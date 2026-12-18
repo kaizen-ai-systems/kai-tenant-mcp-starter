@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kaizen": {
+      "command": "mcp-server",
+      "env": {
+        "KAIZEN_API_BASE_URL": "https://api.kaizenaisystems.com",
+        "KAIZEN_API_KEY": "kzt_v1.REPLACE_WITH_YOUR_TENANT_TOKEN"
+      }
+    }
+  }
+}
